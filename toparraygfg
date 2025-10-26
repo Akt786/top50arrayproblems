@@ -1,0 +1,52 @@
+class Solution: # Rotate array one step clockwise
+    def rotate(self, arr):
+        last = arr[-1]
+        for i in range(len(arr) - 1, 0, -1):
+            arr[i] = arr[i - 1]
+        arr[0] = last
+
+
+class Solution:
+   def isSubset(self, a , b):
+    
+    elements = set(a)
+    
+    for num in b:
+        if num not in elements:
+            return False
+    return True
+    
+a = [11, 7, 1, 13, 21, 3, 7, 3]
+
+b = [11, 3, 7, 1, 7]
+
+print(isSubset(self, a, b))
+
+a = [1, 2, 3, 4, 4, 5, 6]
+
+b = [1, 2 , 4]
+
+print(isSubset(self, a, b))
+
+a = [10, 5, 2, 23, 19]
+
+b = [19, 5, 3]
+
+print(isSubset(self, a, b))
+
+class Solution:
+    def getMinMax(self, arr):
+        min_val = arr[0]
+        max_val = arr[0]
+        # Traverse the array
+        
+        for num in arr:
+            if num < min_val:
+                min_val = num
+            elif num > max_val:
+                max_val = num
+                
+            # Return as a tuple (min, max)
+        return (min_val, max_val)
+    
+
